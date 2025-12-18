@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio - João Domingues</title>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#inicio">João Domingues</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#resumo">Resumo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section id="inicio" class="py-5" style="margin-top: 70px">
+            <div class="container text-center">
+                <article>
+                    <header>
+                        <h1>Olá, eu sou o João</h1>
+                        <p>Aluno do IFES do Curso de Administração e Desenvolvimento de Sistemas</p>
+                    </header>
+                </article>
+            </div>
+        </section>
+
+        <section id="resumo" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="fw-bold text-center mb-4">Resumo</h2>
+                <p class="text-center">
+                    Formado em engenharia da computação em 2022 pela multivix, trabalhei por um ano como técnico de infraestrutura. Depois cursei uma pós-graduação na UNICAMP sobre fundamentos de banco de dados e agora iniciei uma segunda graduação na modalidade EAD no IFES, no curso de análise e desenvolvimento de sistemas com o intuito de voltar ao mercado de trabalho.
+                </p>
+            </div>
+        </section>
+
+        <section id="projetos" class="py-5">
+            <div class="text-center mb-4">
+                <input type="text" id="busca-projetos" class="form-control w-50 mx-auto" placeholder="Buscar projetos..." />
+            </div>
+            <div class="container">
+                <h2 class="fw-bold text-center mb-5">Projetos</h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 card-projeto">
+                            <div class="card-body">
+                                <h5 class="card-title">Unfolding Fractals</h5>
+                                <p class="card-text">Representação visual em python do conceito de Unfolding Fractals.</p>
+                                <a href="https://github.com/joao-domingues/Unfolding-Fractals" target="_blank" class="btn btn-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100 card-projeto">
+                            <div class="card-body">
+                                <h5 class="card-title">Enquadrando</h5>
+                                <p class="card-text">Projeto que faz download de posters via TMDB API, gera um código do Spotify e baixa episódios do podcast Enquadrando.</p>
+                                <a href="https://github.com/joao-domingues/Enquadrando-projeto" target="_blank" class="btn btn-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100 card-projeto">
+                            <div class="card-body">
+                                <h5 class="card-title">Webscrapping no Zoom</h5>
+                                <p class="card-text">Projeto que exporta lista de produtos do site Zoom para uma tabela Excel usando Web Scraping.</p>
+                                <a href="https://github.com/joao-domingues/webscrapping-zoom" target="_blank" class="btn btn-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contato" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="fw-bold text-center mb-4">Contato</h2>
+                <div class="row justify-content-center">
+                    <div class="col-md-6">
+                        <form id="form-contato">
+                            <div id="feedback-msg" class="mb-3"></div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Nome</label>
+                                <input type="text" id="nome" class="form-control" required />
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Email</label>
+                                <input type="email" id="email" class="form-control" required />
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Mensagem</label>
+                                <textarea id="mensagem" class="form-control" rows="4" required></textarea>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="contato" class="form-label">Tipo de mensagem</label>
+                                <select id="contato" name="contato" class="form-select" required>
+                                    <option value="" disabled selected>Escolha uma opção</option>
+                                    <option value="contato">Contato</option>
+                                    <option value="feedback">Feedback</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary w-100">Enviar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-3 text-center" style="background: #f0f0f0">
+        <p class="mb-0">© 2025 João Domingues</p>
+        <small>Email: joaodominguesds@gmail.com</small>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <button id="btn-topo" style="display:none; position: fixed; bottom: 20px; right: 20px;" class="btn btn-dark">↑ Topo</button>
+</body>
+</html>

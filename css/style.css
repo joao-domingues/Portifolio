@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    background-color: #ABC8C0;
+    color: #70566D;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #42273B;
+}
+
+a:hover {
+    color: #70566D;
+}
+
+.navbar {
+    background-color: #9EE493 !important;
+}
+
+.navbar-brand {
+    color: #42273B !important;
+    font-weight: 700;
+}
+
+.nav-link {
+    color: #42273B !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #70566D !important;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+.section-title {
+    color: #42273B;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.resumo-text {
+    font-size: 1.1rem;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.card-title {
+    color: #42273B;
+    font-weight: 600;
+}
+
+.card-text {
+    color: #70566D;
+}
+
+.btn-projeto {
+    background-color: #9EE493;
+    color: #42273B;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.btn-projeto:hover {
+    background-color: #DAF7DC;
+}
+
+.form-control, .form-select {
+    border-radius: 8px;
+    border: 1px solid #70566D;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #42273B;
+    box-shadow: 0 0 4px rgba(66, 39, 59, 0.4);
+}
+
+footer {
+    background-color: #42273B;
+    color: #DAF7DC;
+    text-align: center;
+    padding: 20px 0;
+}
+
+footer a {
+    color: #9EE493;
+}
+
+footer a:hover {
+    color: #DAF7DC;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .section {
+        padding: 30px 0;
+    }
+
+    .card {
+        margin-bottom: 20px;
+    }
+}
